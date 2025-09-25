@@ -1,0 +1,11 @@
+fastapi
+uvicorn 
+python-dotenv
+tavily-python
+trafilatura
+pydantic
+pydantic-settings
+google-generativeai
+sentence-transformers
+pytorch
+numpy
